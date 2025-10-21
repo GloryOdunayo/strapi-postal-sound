@@ -35,6 +35,9 @@
       "components": [
         "hotspots.music-recommendations"
       ]
+    },
+    "description": {
+      "type": "text"
     }
   }
 }
