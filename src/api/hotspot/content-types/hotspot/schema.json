@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "hotspots",
+  "info": {
+    "singularName": "hotspot",
+    "pluralName": "hotspots",
+    "displayName": "Hotspot"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "latitude": {
+      "type": "decimal"
+    },
+    "longitude": {
+      "type": "decimal"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "musicRecommendations": {
+      "type": "dynamiczone",
+      "components": [
+        "hotspots.music-recommendations"
+      ]
+    }
+  }
+}
